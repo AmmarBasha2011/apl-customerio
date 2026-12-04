@@ -1,0 +1,20 @@
+{
+  "name": "customerio",
+  "package": "customerio",
+  "version": "1.0.0",
+  "title": "مكتبة customerio — مكتبة customerio للغة APL للغة APL",
+  "description": "مكتبة customerio للغة APL. كلمات عربية للغة APL تلف حزمة customerio.",
+  "entry": "customerio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "customerio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "customerio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-customerio"
+}
