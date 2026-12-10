@@ -3,7 +3,7 @@
  "package": "customerio",
  "version": "1.0.0",
  "title": "مكتبة customerio للغة APL",
- "description": "مكتبة customerio للغة APL. كلمات عربية للغة APL تلف حزمة customerio.",
+ "description": "إرسال الأحداث إلى Customer.io بأسماء عربية: الربط، والأسماء البديلة، وتتبع الصفحات.",
  "entry": "customerio_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
